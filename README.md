@@ -1,4 +1,4 @@
-# Task Tracker: Excel Data Entry Project
+## Excel Data Entry Project
 
 An Excel workbook for recording tasks, assigning them to people and tracking their deadlines. Manual data entry is combined with formulas, a drop-down list and conditional formatting, so status and email details fill in automatically.
 
