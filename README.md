@@ -65,15 +65,3 @@ An Excel workbook for recording tasks, assigning them to people and tracking the
 - Conditional formatting to highlight status
 - Filters for sorting and searching records
 
-## How to use
-
-1. Download the workbook and open it in Microsoft Excel.
-2. Add a task with its date, details, responsible person and target date.
-3. Add any new person to the `Name & Email id` sheet.
-4. Choose `D`, `W` or `C` in the Update column.
-5. Enter the completion date when the task is finished or closed.
-6. For new rows, copy the formulas and drop-down down from the row above.
-
-## Note
-
-`TODAY()` recalculates each time the workbook is opened, so days left and overdue status change over time.
